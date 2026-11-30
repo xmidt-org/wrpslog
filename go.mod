@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/wrpslog instead.
 module github.com/xmidt-org/wrpslog
 
 go 1.26.5
