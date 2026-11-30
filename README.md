@@ -4,8 +4,11 @@ SPDX-License-Identifier: Apache-2.0
 -->
 # wrpslog
 
-[![Build Status](https://github.com/xmidt-org/wrpslog/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/wrpslog/actions/workflows/ci.yml)
-[![codecov](https://codecov.io/gh/xmidt-org/wrpslog/branch/main/graph/badge.svg?token=TBD)](https://codecov.io/gh/xmidt-org/wrpslog/tree/main)
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/wrpslog](https://github.com/rdkcentral/wrpslog).
+> Please open issues and pull requests there.
+
 [![Go Report Card](https://goreportcard.com/badge/github.com/xmidt-org/wrpslog)](https://goreportcard.com/report/github.com/xmidt-org/wrpslog)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/wrpslog/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/wrpslog.svg)](https://github.com/xmidt-org/wrpslog/releases)
